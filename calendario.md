@@ -21,3 +21,6 @@
 | 4 | Vie | 13/11/2026 | Frase | ¿Qué fue lo más difícil de organizar esta temporada? (fin de temporada, pregunta a la comunidad) | tanda-03 |
 | 5 | Mié | 18/11/2026 | Post | ¿No puede ir al entrenamiento? Avisar la ausencia desde la app (para las familias) | tanda-04 |
 | 5 | Vie | 20/11/2026 | Frase | ¿Quién organiza todo en tu categoría? (pregunta a la comunidad: padres que colaboran) | tanda-04 |
+| 6 | Lun | 23/11/2026 | Carrusel 4 | La tabla y el fixture se actualizan solos (integración multiliga) | tanda-05 |
+| 6 | Mié | 25/11/2026 | Post | Para la comisión: ¿cuántas familias usan la app? (tablero de uso) | tanda-05 |
+| 6 | Vie | 27/11/2026 | Frase | Que 2027 arranque con la app del club (fin de temporada) | tanda-05 |
