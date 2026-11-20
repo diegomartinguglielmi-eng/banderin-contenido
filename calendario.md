@@ -24,3 +24,6 @@
 | 6 | Lun | 23/11/2026 | Carrusel 4 | La tabla y el fixture se actualizan solos (integración multiliga) | tanda-05 |
 | 6 | Mié | 25/11/2026 | Post | Para la comisión: ¿cuántas familias usan la app? (tablero de uso) | tanda-05 |
 | 6 | Vie | 27/11/2026 | Frase | Que 2027 arranque con la app del club (fin de temporada) | tanda-05 |
+| 7 | Lun | 30/11/2026 | Carrusel 4 | La previa: conocé al rival antes del partido (posición, últimos 3, Apertura) | tanda-06 |
+| 7 | Mié | 02/12/2026 | Post | Tu escudo, tus colores: la app es de tu club | tanda-06 |
+| 7 | Vie | 04/12/2026 | Frase | ¿Tu club entrena en el verano? (vacaciones, pregunta a la comunidad) | tanda-06 |
