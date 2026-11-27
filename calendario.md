@@ -27,3 +27,6 @@
 | 7 | Lun | 30/11/2026 | Carrusel 4 | La previa: conocé al rival antes del partido (posición, últimos 3, Apertura) | tanda-06 |
 | 7 | Mié | 02/12/2026 | Post | Tu escudo, tus colores: la app es de tu club | tanda-06 |
 | 7 | Vie | 04/12/2026 | Frase | ¿Tu club entrena en el verano? (vacaciones, pregunta a la comunidad) | tanda-06 |
+| 8 | Lun | 07/12/2026 | Carrusel 4 | Para profes: tu plantel y la próxima fecha, en un solo lugar (varias categorías, seguimiento y recordatorio) | tanda-07 |
+| 8 | Mié | 09/12/2026 | Post | ¿A qué hora citan? ¿En qué cancha? (dolor: el grupo de WhatsApp, próximo partido primero) | tanda-07 |
+| 8 | Vie | 11/12/2026 | Frase | Lo de tu hijo, primero (función: inicio de las familias) | tanda-07 |
