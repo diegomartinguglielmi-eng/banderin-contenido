@@ -30,3 +30,6 @@
 | 8 | Lun | 07/12/2026 | Carrusel 4 | Para profes: tu plantel y la próxima fecha, en un solo lugar (varias categorías, seguimiento y recordatorio) | tanda-07 |
 | 8 | Mié | 09/12/2026 | Post | ¿A qué hora citan? ¿En qué cancha? (dolor: el grupo de WhatsApp, próximo partido primero) | tanda-07 |
 | 8 | Vie | 11/12/2026 | Frase | Lo de tu hijo, primero (función: inicio de las familias) | tanda-07 |
+| 9 | Lun | 14/12/2026 | Carrusel 3 | Tormenta de verano: el cambio de entrenamiento llega a cada familia (dolor: lluvia, avisos suspendido/modificado) | tanda-08 |
+| 9 | Mié | 16/12/2026 | Post | Dos hijos, dos categorías, un solo inicio (para las familias: pendientes de todos los hijos) | tanda-08 |
+| 9 | Vie | 18/12/2026 | Frase | ¿Cómo despide el año tu club? (fin de año, pregunta a la comunidad) | tanda-08 |
