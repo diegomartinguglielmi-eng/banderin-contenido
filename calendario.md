@@ -33,3 +33,6 @@
 | 9 | Lun | 14/12/2026 | Carrusel 3 | Tormenta de verano: el cambio de entrenamiento llega a cada familia (dolor: lluvia, avisos suspendido/modificado) | tanda-08 |
 | 9 | Mié | 16/12/2026 | Post | Dos hijos, dos categorías, un solo inicio (para las familias: pendientes de todos los hijos) | tanda-08 |
 | 9 | Vie | 18/12/2026 | Frase | ¿Cómo despide el año tu club? (fin de año, pregunta a la comunidad) | tanda-08 |
+| 10 | Lun | 21/12/2026 | Carrusel 4 | Todo el club en una sola app (función: resumen; convocatorias, tabla multiliga, tablero de la comisión) | tanda-09 |
+| 10 | Mié | 23/12/2026 | Post | Avisá el receso una sola vez (mensajes y comunicados, vacaciones) | tanda-09 |
+| 10 | Vie | 25/12/2026 | Frase | ¡Feliz Navidad, club de barrio! (fecha especial: Navidad, agradecimiento) | tanda-09 |
