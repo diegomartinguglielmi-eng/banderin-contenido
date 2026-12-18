@@ -36,3 +36,6 @@
 | 10 | Lun | 21/12/2026 | Carrusel 4 | Todo el club en una sola app (función: resumen; convocatorias, tabla multiliga, tablero de la comisión) | tanda-09 |
 | 10 | Mié | 23/12/2026 | Post | Avisá el receso una sola vez (mensajes y comunicados, vacaciones) | tanda-09 |
 | 10 | Vie | 25/12/2026 | Frase | ¡Feliz Navidad, club de barrio! (fecha especial: Navidad, agradecimiento) | tanda-09 |
+| 11 | Lun | 28/12/2026 | Carrusel 4 | Para la comisión: arrancá 2027 con el club ordenado (tablero de convocatorias, uso de la app, comunicados) | tanda-10 |
+| 11 | Mié | 30/12/2026 | Post | Se instala desde el celular, sin tiendas de apps (PWA, de cara a 2027) | tanda-10 |
+| 11 | Vie | 01/01/2027 | Frase | ¿Qué le pedís a tu club para 2027? (fecha especial: Año Nuevo, pregunta a la comunidad) | tanda-10 |
