@@ -39,3 +39,6 @@
 | 11 | Lun | 28/12/2026 | Carrusel 4 | Para la comisión: arrancá 2027 con el club ordenado (tablero de convocatorias, uso de la app, comunicados) | tanda-10 |
 | 11 | Mié | 30/12/2026 | Post | Se instala desde el celular, sin tiendas de apps (PWA, de cara a 2027) | tanda-10 |
 | 11 | Vie | 01/01/2027 | Frase | ¿Qué le pedís a tu club para 2027? (fecha especial: Año Nuevo, pregunta a la comunidad) | tanda-10 |
+| 12 | Lun | 04/01/2027 | Carrusel 4 | Va o No puede: así confirman las familias (función: convocatorias, del lado de las familias) | tanda-11 |
+| 12 | Mié | 06/01/2027 | Post | La previa: conocé al rival antes del partido (Apertura, posición, últimos 3) | tanda-11 |
+| 12 | Vie | 08/01/2027 | Frase | ¿Cuándo abren las inscripciones en tu club? (fecha especial: inscripciones 2027, pregunta a la comunidad) | tanda-11 |
